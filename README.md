@@ -17,14 +17,14 @@ Implementación interactiva en consola del clásico Tres en Raya (Tic-Tac-Toe). 
 * **Clean Code:** Funciones pequeñas, nombres descriptivos y flujos de control claros.
 
 ### Instalación
+  
+1. Clona el repositorio:
+   ```bash
+   git clone git@github.com:urmendizx/TicTacDoh.git
+   ```
 
-Clona el repositorio:
-    ```bash
-    git clone git@github.com:urmendizx/TicTacDoh.git
-    ```
-
-Compila y ejecuta:
-    ```bash
-    javac *.java
-    java TicTacDoh
-    ```
+2. Compila y ejecuta:
+   ```bash
+   javac *.java
+   java TicTacDoh
+   ```
